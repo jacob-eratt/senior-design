@@ -1,0 +1,30 @@
+wrote 13 fixture files to C:\Users\Ibrah\Desktop\ECE_364D\senior-design\.vivado\publish_test_interface\resnet8_project\r8_fpga\build\fixtures; param image sha256 bebff1d2b84768714a6c5a98ce43a133ebbb81693f0e91f53d5f8fa440d40124
+  sample    logits [-25, 3, -64, -50, -96, -80, -77, -87, 56, -39]
+  edge      logits [6, -6, -7, 3, -13, -22, -1, -51, -41, -39]
+  checker   logits [-128, 86, -128, 52, -128, -73, 91, -128, -128, -128]
+  noise     logits [-113, -85, -49, 1, -128, -45, -77, -47, -128, -52]
+
+****** xsim v2024.2 (64-bit)
+  **** SW Build 5239630 on Fri Nov 08 22:35:27 MST 2024
+  **** IP Build 5239520 on Sun Nov 10 16:12:51 MST 2024
+  **** SharedData Build 5239561 on Fri Nov 08 14:39:27 MST 2024
+  **** Start of session at: Mon Nov 30 02:49:56 2026
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source xsim.dir/tb_r8_axi_top_snap/xsim_script.tcl
+# xsim {tb_r8_axi_top_snap} -autoloadwcfg -runall
+Time resolution is 1 ps
+run -all
+frame   sample OK: 7173 writes bit-exact, logits d938a9b3b0a0cec003e7, cycles 69100 feed 56324 passes 311 ppu 8965
+frame     edge OK: 7173 writes bit-exact, logits d9d7cdffeaf303f9fa06, cycles 69100 feed 56324 passes 311 ppu 8965
+frame  checker OK: 7173 writes bit-exact, logits 8080805bb78034805680, cycles 69100 feed 56324 passes 311 ppu 8965
+frame    noise OK: 7173 writes bit-exact, logits cc80d1b3d38001cfab8f, cycles 69100 feed 56324 passes 311 ppu 8965
+frame   sample conv0-only run OK (1024 writes) and 1024-word M_AXIS dump, cycles 10385
+frame    noise OK: 7173 writes bit-exact, logits cc80d1b3d38001cfab8f, cycles 69100 feed 56324 passes 311 ppu 8965
+PASS tb_r8_axi_top: 6 runs, 36889 activation words bit-exact, 1029 dump words, RUNS=6
+$finish called at time : 4070780 ns : File "C:/Users/Ibrah/Desktop/ECE_364D/senior-design/.vivado/publish_test_interface/resnet8_project/r8_fpga/tb/tb_r8_axi_top.sv" Line 326
+run: Time (s): cpu = 00:00:00 ; elapsed = 00:05:32 . Memory (MB): peak = 203.387 ; gain = 0.000
+exit
+INFO: xsimkernel Simulation Memory Usage: 38024 KB (Peak: 38024 KB), Simulation CPU Usage: 328999 ms
+INFO: [Common 17-206] Exiting xsim at Mon Nov 30 02:55:32 2026...

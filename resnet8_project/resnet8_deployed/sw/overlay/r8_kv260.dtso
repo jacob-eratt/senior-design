@@ -1,0 +1,90 @@
+// Device-tree overlay for the R8 accelerator bitstream on KV260 (Ubuntu 22.04,
+// dfx-mgr/xmutil "flat" app). Matches build_r8_soc.tcl:
+//   accelerator AXI-Lite 0xA0000000 (64K), AXI DMA 0xA0010000 (64K)
+//   pl_ps_irq0[0]=MM2S (SPI 89), [1]=S2MM (SPI 90), [2]=accelerator (SPI 91)
+//   pl_clk0 100 MHz (zynqmp_clk 71), pl_clk1 200 MHz (zynqmp_clk 72)
+//   HPM0_FPD 128-bit, HP0_FPD 128-bit
+// Compile: dtc -@ -O dtb -o r8_kv260.dtbo r8_kv260.dtso
+/dts-v1/;
+/plugin/;
+
+/ {
+	fragment@0 {
+		target = <&fpga_full>;
+		__overlay__ {
+			#address-cells = <2>;
+			#size-cells = <2>;
+			firmware-name = "r8_kv260.bit.bin";
+			resets = <&zynqmp_reset 116>;
+		};
+	};
+
+	fragment@1 {
+		target = <&amba>;
+		__overlay__ {
+			#address-cells = <2>;
+			#size-cells = <2>;
+
+			r8_afi0: afi0 {
+				compatible = "xlnx,afi-fpga";
+				config-afi = <0 0>, <1 0>, <2 0>, <3 0>, <4 0>, <5 0>, <6 0>, <7 0>,
+					     <8 0>, <9 0>, <10 0>, <11 0>, <12 0>, <13 0>, <14 0xa00>, <15 0x000>;
+			};
+
+			r8_clk0: r8_clocking0 {
+				compatible = "xlnx,fclk";
+				#clock-cells = <0>;
+				clocks = <&zynqmp_clk 71>;
+				assigned-clocks = <&zynqmp_clk 71>;
+				assigned-clock-rates = <100000000>;
+				clock-output-names = "r8_pl_clk0";
+			};
+
+			r8_clk1: r8_clocking1 {
+				compatible = "xlnx,fclk";
+				#clock-cells = <0>;
+				clocks = <&zynqmp_clk 72>;
+				assigned-clocks = <&zynqmp_clk 72>;
+				assigned-clock-rates = <200000000>;
+				clock-output-names = "r8_pl_clk1";
+			};
+
+			r8_dma: dma@a0010000 {
+				compatible = "xlnx,axi-dma-7.1", "xlnx,axi-dma-1.00.a";
+				reg = <0x0 0xa0010000 0x0 0x10000>;
+				#dma-cells = <1>;
+				interrupt-parent = <&gic>;
+				interrupts = <0 89 4>, <0 90 4>;
+				interrupt-names = "mm2s_introut", "s2mm_introut";
+				clocks = <&zynqmp_clk 71>, <&zynqmp_clk 71>, <&zynqmp_clk 71>;
+				clock-names = "s_axi_lite_aclk", "m_axi_mm2s_aclk", "m_axi_s2mm_aclk";
+				xlnx,addrwidth = <0x40>;
+				xlnx,sg-length-width = <0x17>;
+				dma-channel@a0010000 {
+					compatible = "xlnx,axi-dma-mm2s-channel";
+					dma-channels = <1>;
+					interrupts = <0 89 4>;
+					xlnx,datawidth = <0x100>;
+					xlnx,device-id = <0x0>;
+				};
+				dma-channel@a0010030 {
+					compatible = "xlnx,axi-dma-s2mm-channel";
+					dma-channels = <1>;
+					interrupts = <0 90 4>;
+					xlnx,datawidth = <0x100>;
+					xlnx,device-id = <0x0>;
+				};
+			};
+
+			r8accel@a0000000 {
+				compatible = "ece364d,r8-accel-1.0";
+				reg = <0x0 0xa0000000 0x0 0x10000>;
+				interrupt-parent = <&gic>;
+				interrupts = <0 91 4>;
+				clocks = <&zynqmp_clk 71>;
+				dmas = <&r8_dma 0>, <&r8_dma 1>;
+				dma-names = "tx", "rx";
+			};
+		};
+	};
+};

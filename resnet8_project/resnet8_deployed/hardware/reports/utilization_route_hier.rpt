@@ -1,0 +1,78 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2024.2 (win64) Build 5239630 Fri Nov 08 22:35:27 MST 2024
+| Date         : Mon Nov 30 03:29:40 2026
+| Host         : IBIXPS running 64-bit major release  (build 9200)
+| Command      : report_utilization -hierarchical -hierarchical_depth 4 -file C:/Users/Ibrah/Desktop/ECE_364D/senior-design/.vivado/publish_test_interface/resnet8_project/r8_fpga/hardware/reports/utilization_route_hier.rpt
+| Design       : system_wrapper
+| Device       : xck26-sfvc784-2LV-c
+| Speed File   : -2LV
+| Design State : Routed
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Utilization Design Information
+
+Table of Contents
+-----------------
+1. Utilization by Hierarchy
+
+1. Utilization by Hierarchy
+---------------------------
+
++--------------------------------------------------------+----------------------------------------------------+------------+------------+---------+------+-------+--------+--------+------+------------+
+|                        Instance                        |                       Module                       | Total LUTs | Logic LUTs | LUTRAMs | SRLs |  FFs  | RAMB36 | RAMB18 | URAM | DSP Blocks |
++--------------------------------------------------------+----------------------------------------------------+------------+------------+---------+------+-------+--------+--------+------+------------+
+| system_wrapper                                         |                                              (top) |      30616 |      28192 |    1282 | 1142 | 47748 |     36 |      2 |   12 |        811 |
+|   system_i                                             |                                             system |      30616 |      28192 |    1282 | 1142 | 47748 |     36 |      2 |   12 |        811 |
+|     (system_i)                                         |                                             system |          0 |          0 |       0 |    0 |     0 |      0 |      0 |    0 |          0 |
+|     accelerator                                        |                               system_accelerator_0 |      23595 |      22399 |     256 |  940 | 35236 |     28 |      0 |   12 |        811 |
+|       inst                                             |                     system_accelerator_0_r8_axi_bd |      23595 |      22399 |     256 |  940 | 35236 |     28 |      0 |   12 |        811 |
+|         impl                                           |                    system_accelerator_0_r8_axi_top |      23595 |      22399 |     256 |  940 | 35236 |     28 |      0 |   12 |        811 |
+|     ctrl                                               |                                      system_ctrl_0 |        694 |        693 |       0 |    1 |   844 |      0 |      0 |    0 |          0 |
+|       inst                                             |                              system_ctrl_0_bd_14a5 |        694 |        693 |       0 |    1 |   844 |      0 |      0 |    0 |          0 |
+|         clk_map                                        |                   system_ctrl_0_clk_map_imp_TFK4ZB |         12 |         11 |       0 |    1 |    22 |      0 |      0 |    0 |          0 |
+|         m00_exit_pipeline                              |        system_ctrl_0_m00_exit_pipeline_imp_14PPFCC |          7 |          7 |       0 |    0 |     9 |      0 |      0 |    0 |          0 |
+|         m00_nodes                                      |                system_ctrl_0_m00_nodes_imp_1HZ5SQO |         21 |         21 |       0 |    0 |    27 |      0 |      0 |    0 |          0 |
+|         m00_sc2axi                                     |                     system_ctrl_0_bd_14a5_m00s2a_0 |          0 |          0 |       0 |    0 |     0 |      0 |      0 |    0 |          0 |
+|         m01_exit_pipeline                              |        system_ctrl_0_m01_exit_pipeline_imp_112A0BW |          7 |          7 |       0 |    0 |     9 |      0 |      0 |    0 |          0 |
+|         m01_nodes                                      |                 system_ctrl_0_m01_nodes_imp_QI706U |         22 |         22 |       0 |    0 |    27 |      0 |      0 |    0 |          0 |
+|         m01_sc2axi                                     |                     system_ctrl_0_bd_14a5_m01s2a_0 |          0 |          0 |       0 |    0 |     0 |      0 |      0 |    0 |          0 |
+|         s00_axi2sc                                     |                     system_ctrl_0_bd_14a5_s00a2s_0 |          0 |          0 |       0 |    0 |     0 |      0 |      0 |    0 |          0 |
+|         s00_entry_pipeline                             |        system_ctrl_0_s00_entry_pipeline_imp_4VN75B |        524 |        524 |       0 |    0 |   557 |      0 |      0 |    0 |          0 |
+|         s00_nodes                                      |                 system_ctrl_0_s00_nodes_imp_15PER9 |         18 |         18 |       0 |    0 |    25 |      0 |      0 |    0 |          0 |
+|         switchboards                                   |              system_ctrl_0_switchboards_imp_V1B081 |         88 |         88 |       0 |    0 |   168 |      0 |      0 |    0 |          0 |
+|     dma                                                |                                       system_dma_0 |       3138 |       2942 |      32 |  164 |  5006 |      8 |      2 |    0 |          0 |
+|       (dma)                                            |                                       system_dma_0 |          0 |          0 |       0 |    0 |     0 |      0 |      0 |    0 |          0 |
+|       U0                                               |                               system_dma_0_axi_dma |       3138 |       2942 |      32 |  164 |  5006 |      8 |      2 |    0 |          0 |
+|         (U0)                                           |                               system_dma_0_axi_dma |          0 |          0 |       0 |    0 |     0 |      0 |      0 |    0 |          0 |
+|         INCLUDE_MM2S_SOF_EOF_GENERATOR.I_MM2S_DMA_MNGR |                     system_dma_0_axi_dma_mm2s_mngr |         14 |         14 |       0 |    0 |   105 |      0 |      0 |    0 |          0 |
+|         INCLUDE_S2MM_SOF_EOF_GENERATOR.I_S2MM_DMA_MNGR |                     system_dma_0_axi_dma_s2mm_mngr |         28 |         28 |       0 |    0 |   130 |      0 |      0 |    0 |          0 |
+|         I_AXI_DMA_REG_MODULE                           |                    system_dma_0_axi_dma_reg_module |        181 |        181 |       0 |    0 |   327 |      0 |      0 |    0 |          0 |
+|         I_PRMRY_DATAMOVER                              |                         system_dma_0_axi_datamover |       2900 |       2704 |      32 |  164 |  4406 |      8 |      2 |    0 |          0 |
+|         I_RST_MODULE                                   |                    system_dma_0_axi_dma_rst_module |         15 |         15 |       0 |    0 |    38 |      0 |      0 |    0 |          0 |
+|     irqs                                               |                                      system_irqs_0 |          0 |          0 |       0 |    0 |     0 |      0 |      0 |    0 |          0 |
+|     memory                                             |                                    system_memory_0 |       3178 |       2148 |     994 |   36 |  6629 |      0 |      0 |    0 |          0 |
+|       (memory)                                         |                                    system_memory_0 |          0 |          0 |       0 |    0 |     0 |      0 |      0 |    0 |          0 |
+|       inst                                             |                            system_memory_0_bd_e35c |       3178 |       2148 |     994 |   36 |  6629 |      0 |      0 |    0 |          0 |
+|         clk_map                                        |                 system_memory_0_clk_map_imp_X9W7O6 |         37 |         34 |       0 |    3 |    82 |      0 |      0 |    0 |          0 |
+|         m00_exit_pipeline                              |      system_memory_0_m00_exit_pipeline_imp_13R0U8D |        325 |        307 |       0 |   18 |   900 |      0 |      0 |    0 |          0 |
+|         m00_nodes                                      |              system_memory_0_m00_nodes_imp_1Q04JS1 |       1090 |        583 |     506 |    1 |  1659 |      0 |      0 |    0 |          0 |
+|         m00_sc2axi                                     |                   system_memory_0_bd_e35c_m00s2a_0 |          0 |          0 |       0 |    0 |     0 |      0 |      0 |    0 |          0 |
+|         s00_axi2sc                                     |                   system_memory_0_bd_e35c_s00a2s_0 |          0 |          0 |       0 |    0 |     0 |      0 |      0 |    0 |          0 |
+|         s00_entry_pipeline                             |      system_memory_0_s00_entry_pipeline_imp_3G0MXA |        467 |        467 |       0 |    0 |  1014 |      0 |      0 |    0 |          0 |
+|         s00_nodes                                      |               system_memory_0_s00_nodes_imp_75YKGK |        370 |        142 |     228 |    0 |   487 |      0 |      0 |    0 |          0 |
+|         s01_axi2sc                                     |                   system_memory_0_bd_e35c_s01a2s_0 |          0 |          0 |       0 |    0 |     0 |      0 |      0 |    0 |          0 |
+|         s01_entry_pipeline                             |     system_memory_0_s01_entry_pipeline_imp_15XANKQ |        423 |        409 |       0 |   14 |  1117 |      0 |      0 |    0 |          0 |
+|         s01_nodes                                      |              system_memory_0_s01_nodes_imp_10V4MZM |        472 |        212 |     260 |    0 |   577 |      0 |      0 |    0 |          0 |
+|         switchboards                                   |            system_memory_0_switchboards_imp_VO58U8 |          0 |          0 |       0 |    0 |   793 |      0 |      0 |    0 |          0 |
+|     ps                                                 |                                        system_ps_0 |          0 |          0 |       0 |    0 |     0 |      0 |      0 |    0 |          0 |
+|       inst                                             | system_ps_0_zynq_ultra_ps_e_v3_5_5_zynq_ultra_ps_e |          0 |          0 |       0 |    0 |     0 |      0 |      0 |    0 |          0 |
+|     reset                                              |                                     system_reset_0 |         14 |         13 |       0 |    1 |    33 |      0 |      0 |    0 |          0 |
+|       U0                                               |                      system_reset_0_proc_sys_reset |         14 |         13 |       0 |    1 |    33 |      0 |      0 |    0 |          0 |
+|         (U0)                                           |                      system_reset_0_proc_sys_reset |          0 |          0 |       0 |    0 |     1 |      0 |      0 |    0 |          0 |
+|         EXT_LPF                                        |                                 system_reset_0_lpf |          5 |          4 |       0 |    1 |    17 |      0 |      0 |    0 |          0 |
+|         SEQ                                            |                        system_reset_0_sequence_psr |          9 |          9 |       0 |    0 |    15 |      0 |      0 |    0 |          0 |
++--------------------------------------------------------+----------------------------------------------------+------------+------------+---------+------+-------+--------+--------+------+------------+
+* Note: The sum of lower-level cells may be larger than their parent cells total, due to cross-hierarchy LUT combining
+
+

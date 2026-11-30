@@ -1,0 +1,2 @@
+setup WNS 1.260 ns
+hold WHS 0.010 ns

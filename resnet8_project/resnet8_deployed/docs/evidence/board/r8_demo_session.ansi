@@ -1,0 +1,62 @@
+KV260 FPGA ResNet-8  interface 0x52384e01, PL clock 100 MHz, 27x26 INT8 array (702 MACs)
+parameters 287,488 B uploaded once in 29.1 ms (sha256 bebff1d2b8476871); runs so far 1941
+r8> cat
+
+━━ cat_0046.png ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+ ......       ...=#%%%%%%*==+***   class probabilities   (INT8 logit)
+ ..........  ::..=#%%%%%%*++=+**   airplane                              0.0%  -70
+........:==:-=-:.=*#%%%%%++++=+*   automobile                            0.0%  -83
+.........:==+++=-=**%%%%#+++++==   bird                                  0.0%  -34
+.........:=++++=--=+*#%%#***+++=   cat        ███████▏                  29.9%   -7  ✓
+.........:+++++++=-==*%##*******   deer                                  0.1%  -29
+........:=+=****+=--=+***##*##**   dog                                   0.2%  -24
+........:-+#****+++=+=+***####**   frog       ████████████████▊         69.7%   -4 ◀
+........-+++++*****+++=-*##*****   horse                                 0.0%  -50
+........:+++*++*****++-::-=+****   ship                                  0.0%  -63
+...... ..-+++++******+-:-:::--==   truck                                 0.0%  -67
+..... ....-+++++++++*=:------:::
+::::::::::-==--===+===------::::
+----=--=========-===-=====---:::
++=++=++++*+++++++++++++*+=---:::
++++++++++**+++++++++++++++---:::
+32x32 input = what the FPGA sees
+FPGA says: FROG 69.7% ✗ wrong (truth: cat)
+████████████████████████████████████████  1.56 ms total
+■ preprocess 568 µs  ■ frame DMA 80 µs  ■ PL run 710 µs  ■ driver 201 µs
+hardware: 69,100 cycles = 0.691 ms @100 MHz, array fed 82% of cycles, 311 weight-tile passes, 67% MAC utilisation, 94.2 GOP/s
+CPU golden ✓ bit-exact · NumPy reference 283 ms (182x slower)
+r8> random
+
+━━ ship_0054.png ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+@@@@@@@@@@@@@@@@@@@@@@@%%%%%####   class probabilities   (INT8 logit)
+@@@@@@@@@@@@@@@@@@@@@@@%%%%%####   airplane                              0.0%  -19
+%%%%%@@@@@@@@@@@@@@@%%%%%%%####*   automobile                            0.0%  -19
+************************+++++++=   bird                                  0.0%  -46
+++++++++++++++++++++++=======---   cat                                   0.0%  -46
+===+***++++++++=========------::   deer                                  0.0%  -59
++=+*%##*++=============------:::   dog                                   0.0%  -64
+%#%%###%%%##***+++====----:--:::   frog                                  0.0%  -50
+*########%@%%%%%%%%%%#*+==---::.   horse                                 0.0%  -69
+==+*%%@%%##*##%##@@@%%%%%#++++=:   ship       ████████████████████████ 100.0%   51 ◀
+:::::-=+**###*###*++===+==+++:..   truck                                 0.0%  -31
+:::::::-----::----==+++==---=+*-
+::::::::::::::::::........-+*##-
+.:::::::::::::.........      ..
+.........:::..........       ..
+...................  .
+32x32 input = what the FPGA sees
+FPGA says: SHIP 100.0% ✓ correct
+████████████████████████████████████████  1.58 ms total
+■ preprocess 552 µs  ■ frame DMA 94 µs  ■ PL run 744 µs  ■ driver 195 µs
+hardware: 69,100 cycles = 0.691 ms @100 MHz, array fed 82% of cycles, 311 weight-tile passes, 67% MAC utilisation, 94.2 GOP/s
+CPU golden ✓ bit-exact · NumPy reference 281 ms (177x slower)
+r8> bench
+network latency, INT8 frame -> logits, median (log scale):
+  FPGA (this design)   █████████▍                              840 µs  exact  
+  C, 4x A53 cores      █████████████████████▌                13.06 ms  exact  16x slower than FPGA
+  C, 1x A53 core       ██████████████████████████▎           37.68 ms  exact  45x slower than FPGA
+  NumPy integer ref    ███████████████████████████████████▎    286 ms  exact  340x slower than FPGA
+  full benchmark over 100 images with p95, throughput and end-to-end: python3 r8_bench.py
+r8> info
+interface 0x52384e01 · runs 1994 · last run 69,100 cycles, feed 56,324, passes 311, PPU 8,965 · status 0xe0031 error 0x0
+parameters 287,488 B (sha256 bebff1d2b8476871), 2 images this session, 101 test images available

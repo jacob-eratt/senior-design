@@ -1,0 +1,75 @@
+Wrote 20012 PE vectors to C:\Users\Ibrah\Desktop\ECE_364D\senior-design\.vivado\publish_test_interface\resnet8_project\r8_fpga\build\legacy_vectors (seed 1)
+Wrote 4693 cycles, 3889 dot products verified against bias + sum(w*x), 63 passes, ROWS=27 to C:\Users\Ibrah\Desktop\ECE_364D\senior-design\.vivado\publish_test_interface\resnet8_project\r8_fpga\build\legacy_vectors (seed 1)
+Wrote 2512 cycles, 53300 outputs (2050 pixels x 26 columns) verified against X*W, 33 passes, 27x26 to C:\Users\Ibrah\Desktop\ECE_364D\senior-design\.vivado\publish_test_interface\resnet8_project\r8_fpga\build\legacy_vectors (seed 1)
+== tb_ws_pe
+
+****** xsim v2024.2 (64-bit)
+  **** SW Build 5239630 on Fri Nov 08 22:35:27 MST 2024
+  **** IP Build 5239520 on Sun Nov 10 16:12:51 MST 2024
+  **** SharedData Build 5239561 on Fri Nov 08 14:39:27 MST 2024
+  **** Start of session at: Mon Nov 30 02:26:26 2026
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source xsim.dir/tb_ws_pe_snap/xsim_script.tcl
+# xsim {tb_ws_pe_snap} -autoloadwcfg -runall
+Time resolution is 1 ps
+run -all
+PASS tb_ws_pe: 20012 cycles compared, 0 mismatches
+$finish called at time : 100075 ns : File "C:/Users/Ibrah/Desktop/ECE_364D/senior-design/.vivado/publish_test_interface/resnet8_project/brainstorming/conv0/arch3_ws_tpu_27x26/tb/tb_ws_pe.sv" Line 102
+exit
+INFO: [Common 17-206] Exiting xsim at Mon Nov 30 02:26:28 2026...
+== tb_ws_column
+
+****** xsim v2024.2 (64-bit)
+  **** SW Build 5239630 on Fri Nov 08 22:35:27 MST 2024
+  **** IP Build 5239520 on Sun Nov 10 16:12:51 MST 2024
+  **** SharedData Build 5239561 on Fri Nov 08 14:39:27 MST 2024
+  **** Start of session at: Mon Nov 30 02:26:32 2026
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source xsim.dir/tb_ws_column_snap/xsim_script.tcl
+# xsim {tb_ws_column_snap} -autoloadwcfg -runall
+Time resolution is 1 ps
+run -all
+PASS tb_ws_column: ROWS=27, 4693 cycles compared, 3889 dot products, 0 mismatches
+$finish called at time : 23480 ns : File "C:/Users/Ibrah/Desktop/ECE_364D/senior-design/.vivado/publish_test_interface/resnet8_project/brainstorming/conv0/arch3_ws_tpu_27x26/tb/tb_ws_column.sv" Line 136
+exit
+INFO: [Common 17-206] Exiting xsim at Mon Nov 30 02:26:34 2026...
+== tb_ws_mxu
+
+****** xsim v2024.2 (64-bit)
+  **** SW Build 5239630 on Fri Nov 08 22:35:27 MST 2024
+  **** IP Build 5239520 on Sun Nov 10 16:12:51 MST 2024
+  **** SharedData Build 5239561 on Fri Nov 08 14:39:27 MST 2024
+  **** Start of session at: Mon Nov 30 02:26:41 2026
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source xsim.dir/tb_ws_mxu_snap/xsim_script.tcl
+# xsim {tb_ws_mxu_snap} -autoloadwcfg -runall
+Time resolution is 1 ps
+run -all
+PASS tb_ws_mxu: 27x26, 2512 cycles compared, 53300 outputs (= X*W), 0 mismatches
+$finish called at time : 12575 ns : File "C:/Users/Ibrah/Desktop/ECE_364D/senior-design/.vivado/publish_test_interface/resnet8_project/brainstorming/conv0/arch3_ws_tpu_27x26/tb/tb_ws_mxu.sv" Line 122
+exit
+INFO: [Common 17-206] Exiting xsim at Mon Nov 30 02:26:43 2026...
+== tb_ws_axi_top
+
+****** xsim v2024.2 (64-bit)
+  **** SW Build 5239630 on Fri Nov 08 22:35:27 MST 2024
+  **** IP Build 5239520 on Sun Nov 10 16:12:51 MST 2024
+  **** SharedData Build 5239561 on Fri Nov 08 14:39:27 MST 2024
+  **** Start of session at: Mon Nov 30 02:26:50 2026
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source xsim.dir/tb_ws_axi_top_snap/xsim_script.tcl
+# xsim {tb_ws_axi_top_snap} -autoloadwcfg -runall
+Time resolution is 1 ps
+run -all
+PASS tb_ws_axi_top: 1820 INT32 comparisons, AXI ordering/stalls/errors
+$finish called at time : 63430 ns : File "C:/Users/Ibrah/Desktop/ECE_364D/senior-design/.vivado/publish_test_interface/resnet8_project/r8_fpga/build/legacy_tb/tb_ws_axi_top.sv" Line 207
+exit
+INFO: [Common 17-206] Exiting xsim at Mon Nov 30 02:26:52 2026...

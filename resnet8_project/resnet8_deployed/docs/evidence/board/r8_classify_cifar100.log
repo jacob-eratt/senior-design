@@ -1,0 +1,105 @@
+FPGA interface 0x52384e01; parameters 287488 B loaded once in 28.7 ms (sha256 bebff1d2b8476871); 101 image(s)
+airplane_0003.png            airplane    99.6%  (2nd ship 0%, 3rd truck 0%)  truth airplane  OK  1.570 ms  hw 69100 cyc  cpu 285.5 ms  golden OK
+airplane_0010.png            airplane   100.0%  (2nd bird 0%, 3rd frog 0%)  truth airplane  OK  1.509 ms  hw 69100 cyc  cpu 285.7 ms  golden OK
+airplane_0021.png            bird        75.5%  (2nd airplane 24%, 3rd cat 0%)  truth airplane  WRONG  1.517 ms  hw 69100 cyc  cpu 281.5 ms  golden OK
+airplane_0027.png            airplane   100.0%  (2nd truck 0%, 3rd bird 0%)  truth airplane  OK  1.562 ms  hw 69100 cyc  cpu 282.6 ms  golden OK
+airplane_0044.png            airplane   100.0%  (2nd automobile 0%, 3rd ship 0%)  truth airplane  OK  1.510 ms  hw 69100 cyc  cpu 282.6 ms  golden OK
+airplane_0052.png            bird        68.2%  (2nd truck 29%, 3rd airplane 1%)  truth airplane  WRONG  1.537 ms  hw 69100 cyc  cpu 281.2 ms  golden OK
+airplane_0074.png            ship        52.9%  (2nd airplane 40%, 3rd truck 4%)  truth airplane  WRONG  1.506 ms  hw 69100 cyc  cpu 282.8 ms  golden OK
+airplane_0090.png            airplane   100.0%  (2nd deer 0%, 3rd ship 0%)  truth airplane  OK  1.506 ms  hw 69100 cyc  cpu 283.6 ms  golden OK
+airplane_0097.png            airplane    83.8%  (2nd bird 15%, 3rd ship 1%)  truth airplane  OK  1.508 ms  hw 69100 cyc  cpu 284.9 ms  golden OK
+airplane_0098.png            airplane    99.6%  (2nd bird 0%, 3rd deer 0%)  truth airplane  OK  1.538 ms  hw 69100 cyc  cpu 283.6 ms  golden OK
+automobile_0006.png          automobile  99.6%  (2nd truck 0%, 3rd cat 0%)  truth automobileOK  1.547 ms  hw 69100 cyc  cpu 283.6 ms  golden OK
+automobile_0009.png          automobile  94.3%  (2nd truck 6%, 3rd frog 0%)  truth automobileOK  1.561 ms  hw 69100 cyc  cpu 284.0 ms  golden OK
+automobile_0037.png          automobile  75.5%  (2nd truck 24%, 3rd ship 0%)  truth automobileOK  1.509 ms  hw 69100 cyc  cpu 284.2 ms  golden OK
+automobile_0066.png          automobile  99.8%  (2nd ship 0%, 3rd truck 0%)  truth automobileOK  1.504 ms  hw 69100 cyc  cpu 282.5 ms  golden OK
+automobile_0081.png          automobile 100.0%  (2nd truck 0%, 3rd airplane 0%)  truth automobileOK  1.557 ms  hw 69100 cyc  cpu 283.3 ms  golden OK
+automobile_0082.png          automobile 100.0%  (2nd truck 0%, 3rd horse 0%)  truth automobileOK  1.644 ms  hw 69100 cyc  cpu 282.6 ms  golden OK
+automobile_0104.png          automobile 100.0%  (2nd truck 0%, 3rd ship 0%)  truth automobileOK  1.617 ms  hw 69100 cyc  cpu 282.2 ms  golden OK
+automobile_0105.png          automobile 100.0%  (2nd truck 0%, 3rd horse 0%)  truth automobileOK  1.531 ms  hw 69100 cyc  cpu 283.2 ms  golden OK
+automobile_0114.png          automobile 100.0%  (2nd truck 0%, 3rd airplane 0%)  truth automobileOK  1.623 ms  hw 69100 cyc  cpu 282.3 ms  golden OK
+automobile_0122.png          automobile 100.0%  (2nd truck 0%, 3rd frog 0%)  truth automobileOK  1.598 ms  hw 69100 cyc  cpu 282.8 ms  golden OK
+bird_0025.png                bird        94.9%  (2nd deer 3%, 3rd horse 1%)  truth bird      OK  1.624 ms  hw 69100 cyc  cpu 283.6 ms  golden OK
+bird_0035.png                truck       99.1%  (2nd ship 1%, 3rd automobile 0%)  truth bird      WRONG  1.613 ms  hw 69100 cyc  cpu 283.1 ms  golden OK
+bird_0065.png                bird       100.0%  (2nd frog 0%, 3rd deer 0%)  truth bird      OK  1.496 ms  hw 69100 cyc  cpu 282.5 ms  golden OK
+bird_0067.png                bird        99.8%  (2nd ship 0%, 3rd airplane 0%)  truth bird      OK  1.513 ms  hw 69100 cyc  cpu 283.9 ms  golden OK
+bird_0070.png                airplane    66.3%  (2nd bird 21%, 3rd ship 4%)  truth bird      WRONG  1.613 ms  hw 69100 cyc  cpu 282.5 ms  golden OK
+bird_0075.png                bird       100.0%  (2nd dog 0%, 3rd airplane 0%)  truth bird      OK  1.518 ms  hw 69100 cyc  cpu 284.7 ms  golden OK
+bird_0084.png                bird        99.3%  (2nd airplane 0%, 3rd cat 0%)  truth bird      OK  1.624 ms  hw 69100 cyc  cpu 283.0 ms  golden OK
+bird_0086.png                truck       41.1%  (2nd cat 31%, 3rd bird 23%)  truth bird      WRONG  1.527 ms  hw 69100 cyc  cpu 284.2 ms  golden OK
+bird_0113.png                bird       100.0%  (2nd frog 0%, 3rd cat 0%)  truth bird      OK  1.612 ms  hw 69100 cyc  cpu 283.1 ms  golden OK
+bird_0118.png                bird        90.9%  (2nd frog 5%, 3rd horse 3%)  truth bird      OK  1.566 ms  hw 69100 cyc  cpu 284.3 ms  golden OK
+cat_0000.png                 cat        100.0%  (2nd frog 0%, 3rd bird 0%)  truth cat       OK  1.504 ms  hw 69100 cyc  cpu 283.1 ms  golden OK
+cat_0008.png                 cat         99.7%  (2nd deer 0%, 3rd dog 0%)  truth cat       OK  1.563 ms  hw 69100 cyc  cpu 281.0 ms  golden OK
+cat_0046.png                 frog        69.7%  (2nd cat 30%, 3rd dog 0%)  truth cat       WRONG  1.518 ms  hw 69100 cyc  cpu 282.3 ms  golden OK
+cat_0053.png                 cat         99.6%  (2nd frog 0%, 3rd dog 0%)  truth cat       OK  1.700 ms  hw 69100 cyc  cpu 283.7 ms  golden OK
+cat_0061.png                 dog         99.2%  (2nd cat 1%, 3rd bird 0%)  truth cat       WRONG  1.525 ms  hw 69100 cyc  cpu 282.7 ms  golden OK
+cat_0063.png                 cat         99.8%  (2nd automobile 0%, 3rd dog 0%)  truth cat       OK  1.515 ms  hw 69100 cyc  cpu 282.9 ms  golden OK
+cat_0068.png                 dog         52.2%  (2nd cat 39%, 3rd frog 4%)  truth cat       WRONG  1.508 ms  hw 69100 cyc  cpu 283.1 ms  golden OK
+cat_0077.png                 cat        100.0%  (2nd ship 0%, 3rd airplane 0%)  truth cat       OK  1.511 ms  hw 69100 cyc  cpu 283.6 ms  golden OK
+cat_0078.png                 dog         83.8%  (2nd cat 15%, 3rd frog 0%)  truth cat       WRONG  1.525 ms  hw 69100 cyc  cpu 283.6 ms  golden OK
+cat_0091.png                 cat         99.6%  (2nd frog 0%, 3rd bird 0%)  truth cat       OK  1.519 ms  hw 69100 cyc  cpu 285.3 ms  golden OK
+deer_0022.png                deer        99.9%  (2nd frog 0%, 3rd bird 0%)  truth deer      OK  1.514 ms  hw 69100 cyc  cpu 282.2 ms  golden OK
+deer_0026.png                deer       100.0%  (2nd horse 0%, 3rd bird 0%)  truth deer      OK  1.515 ms  hw 69100 cyc  cpu 281.7 ms  golden OK
+deer_0032.png                deer        80.3%  (2nd cat 20%, 3rd frog 0%)  truth deer      OK  1.538 ms  hw 69100 cyc  cpu 284.0 ms  golden OK
+deer_0036.png                deer       100.0%  (2nd horse 0%, 3rd dog 0%)  truth deer      OK  1.541 ms  hw 69100 cyc  cpu 283.3 ms  golden OK
+deer_0040.png                deer       100.0%  (2nd airplane 0%, 3rd bird 0%)  truth deer      OK  1.594 ms  hw 69100 cyc  cpu 284.2 ms  golden OK
+deer_0058.png                bird        86.9%  (2nd cat 5%, 3rd frog 4%)  truth deer      WRONG  1.518 ms  hw 69100 cyc  cpu 283.1 ms  golden OK
+deer_0094.png                deer       100.0%  (2nd bird 0%, 3rd dog 0%)  truth deer      OK  1.519 ms  hw 69100 cyc  cpu 283.8 ms  golden OK
+deer_0100.png                deer       100.0%  (2nd horse 0%, 3rd dog 0%)  truth deer      OK  1.519 ms  hw 69100 cyc  cpu 283.4 ms  golden OK
+deer_0110.png                deer        98.5%  (2nd frog 1%, 3rd cat 0%)  truth deer      OK  1.565 ms  hw 69100 cyc  cpu 284.2 ms  golden OK
+deer_0117.png                deer        86.6%  (2nd truck 12%, 3rd airplane 1%)  truth deer      OK  1.523 ms  hw 69100 cyc  cpu 281.8 ms  golden OK
+dog_0012.png                 dog         97.7%  (2nd cat 2%, 3rd frog 0%)  truth dog       OK  1.510 ms  hw 69100 cyc  cpu 284.1 ms  golden OK
+dog_0016.png                 dog         96.5%  (2nd horse 2%, 3rd cat 1%)  truth dog       OK  1.521 ms  hw 69100 cyc  cpu 281.7 ms  golden OK
+dog_0024.png                 dog         84.4%  (2nd deer 16%, 3rd cat 0%)  truth dog       OK  1.510 ms  hw 69100 cyc  cpu 282.7 ms  golden OK
+dog_0031.png                 dog        100.0%  (2nd cat 0%, 3rd bird 0%)  truth dog       OK  1.761 ms  hw 69100 cyc  cpu 283.9 ms  golden OK
+dog_0033.png                 dog         79.5%  (2nd frog 11%, 3rd bird 5%)  truth dog       OK  1.511 ms  hw 69100 cyc  cpu 281.3 ms  golden OK
+dog_0039.png                 dog        100.0%  (2nd cat 0%, 3rd truck 0%)  truth dog       OK  1.531 ms  hw 69100 cyc  cpu 283.2 ms  golden OK
+dog_0042.png                 dog         98.9%  (2nd cat 1%, 3rd automobile 0%)  truth dog       OK  1.535 ms  hw 69100 cyc  cpu 281.7 ms  golden OK
+dog_0085.png                 horse       61.7%  (2nd dog 26%, 3rd truck 11%)  truth dog       WRONG  1.533 ms  hw 69100 cyc  cpu 287.7 ms  golden OK
+dog_0101.png                 dog         65.6%  (2nd horse 28%, 3rd frog 5%)  truth dog       OK  1.539 ms  hw 69100 cyc  cpu 287.5 ms  golden OK
+dog_0128.png                 dog         47.9%  (2nd frog 36%, 3rd cat 16%)  truth dog       OK  1.542 ms  hw 69100 cyc  cpu 287.6 ms  golden OK
+frog_0004.png                frog       100.0%  (2nd bird 0%, 3rd automobile 0%)  truth frog      OK  1.511 ms  hw 69100 cyc  cpu 287.5 ms  golden OK
+frog_0005.png                frog       100.0%  (2nd dog 0%, 3rd cat 0%)  truth frog      OK  1.523 ms  hw 69100 cyc  cpu 282.1 ms  golden OK
+frog_0007.png                frog        99.9%  (2nd cat 0%, 3rd deer 0%)  truth frog      OK  1.573 ms  hw 69100 cyc  cpu 288.7 ms  golden OK
+frog_0019.png                frog       100.0%  (2nd bird 0%, 3rd deer 0%)  truth frog      OK  1.514 ms  hw 69100 cyc  cpu 287.8 ms  golden OK
+frog_0029.png                frog       100.0%  (2nd bird 0%, 3rd deer 0%)  truth frog      OK  1.530 ms  hw 69100 cyc  cpu 287.4 ms  golden OK
+frog_0030.png                frog        99.4%  (2nd cat 1%, 3rd bird 0%)  truth frog      OK  1.533 ms  hw 69100 cyc  cpu 283.4 ms  golden OK
+frog_0041.png                frog       100.0%  (2nd bird 0%, 3rd truck 0%)  truth frog      OK  1.535 ms  hw 69100 cyc  cpu 283.7 ms  golden OK
+frog_0043.png                frog       100.0%  (2nd bird 0%, 3rd cat 0%)  truth frog      OK  1.507 ms  hw 69100 cyc  cpu 286.6 ms  golden OK
+frog_0049.png                frog        99.6%  (2nd bird 0%, 3rd cat 0%)  truth frog      OK  1.511 ms  hw 69100 cyc  cpu 283.7 ms  golden OK
+frog_0059.png                cat         49.9%  (2nd frog 50%, 3rd deer 0%)  truth frog      WRONG  1.513 ms  hw 69100 cyc  cpu 286.4 ms  golden OK
+horse_0013.png               horse      100.0%  (2nd frog 0%, 3rd automobile 0%)  truth horse     OK  1.519 ms  hw 69100 cyc  cpu 284.3 ms  golden OK
+horse_0017.png               horse       99.9%  (2nd truck 0%, 3rd frog 0%)  truth horse     OK  1.564 ms  hw 69100 cyc  cpu 283.9 ms  golden OK
+horse_0020.png               horse       99.0%  (2nd dog 1%, 3rd truck 0%)  truth horse     OK  1.516 ms  hw 69100 cyc  cpu 283.8 ms  golden OK
+horse_0048.png               horse      100.0%  (2nd dog 0%, 3rd deer 0%)  truth horse     OK  1.527 ms  hw 69100 cyc  cpu 283.0 ms  golden OK
+horse_0056.png               horse       63.5%  (2nd cat 12%, 3rd frog 12%)  truth horse     OK  1.534 ms  hw 69100 cyc  cpu 283.7 ms  golden OK
+horse_0057.png               cat         70.8%  (2nd horse 23%, 3rd dog 6%)  truth horse     WRONG  1.532 ms  hw 69100 cyc  cpu 283.8 ms  golden OK
+horse_0060.png               horse      100.0%  (2nd deer 0%, 3rd cat 0%)  truth horse     OK  1.532 ms  hw 69100 cyc  cpu 284.4 ms  golden OK
+horse_0069.png               horse       60.8%  (2nd deer 35%, 3rd cat 4%)  truth horse     OK  1.536 ms  hw 69100 cyc  cpu 284.1 ms  golden OK
+horse_0083.png               horse      100.0%  (2nd dog 0%, 3rd cat 0%)  truth horse     OK  1.561 ms  hw 69100 cyc  cpu 283.4 ms  golden OK
+horse_0087.png               horse       70.6%  (2nd cat 23%, 3rd deer 2%)  truth horse     OK  1.514 ms  hw 69100 cyc  cpu 285.5 ms  golden OK
+sample.png                   ship       100.0%  (2nd automobile 0%, 3rd airplane 0%)  1.540 ms  hw 69100 cyc  cpu 283.9 ms  golden OK
+ship_0001.png                ship       100.0%  (2nd automobile 0%, 3rd airplane 0%)  truth ship      OK  1.539 ms  hw 69100 cyc  cpu 283.6 ms  golden OK
+ship_0002.png                ship       100.0%  (2nd automobile 0%, 3rd truck 0%)  truth ship      OK  1.574 ms  hw 69100 cyc  cpu 283.5 ms  golden OK
+ship_0015.png                ship        90.0%  (2nd frog 9%, 3rd airplane 0%)  truth ship      OK  1.505 ms  hw 69100 cyc  cpu 283.4 ms  golden OK
+ship_0018.png                ship       100.0%  (2nd automobile 0%, 3rd truck 0%)  truth ship      OK  1.545 ms  hw 69100 cyc  cpu 285.3 ms  golden OK
+ship_0051.png                ship       100.0%  (2nd airplane 0%, 3rd deer 0%)  truth ship      OK  1.631 ms  hw 69100 cyc  cpu 283.5 ms  golden OK
+ship_0054.png                ship       100.0%  (2nd airplane 0%, 3rd automobile 0%)  truth ship      OK  1.520 ms  hw 69100 cyc  cpu 284.8 ms  golden OK
+ship_0055.png                ship       100.0%  (2nd bird 0%, 3rd airplane 0%)  truth ship      OK  1.526 ms  hw 69100 cyc  cpu 282.8 ms  golden OK
+ship_0072.png                ship       100.0%  (2nd airplane 0%, 3rd cat 0%)  truth ship      OK  1.512 ms  hw 69100 cyc  cpu 283.5 ms  golden OK
+ship_0073.png                ship       100.0%  (2nd airplane 0%, 3rd automobile 0%)  truth ship      OK  1.511 ms  hw 69100 cyc  cpu 283.5 ms  golden OK
+ship_0079.png                ship       100.0%  (2nd airplane 0%, 3rd deer 0%)  truth ship      OK  1.616 ms  hw 69100 cyc  cpu 283.1 ms  golden OK
+truck_0011.png               truck      100.0%  (2nd automobile 0%, 3rd airplane 0%)  truth truck     OK  1.563 ms  hw 69100 cyc  cpu 283.3 ms  golden OK
+truck_0014.png               truck      100.0%  (2nd ship 0%, 3rd automobile 0%)  truth truck     OK  1.557 ms  hw 69100 cyc  cpu 284.0 ms  golden OK
+truck_0023.png               truck      100.0%  (2nd automobile 0%, 3rd cat 0%)  truth truck     OK  1.512 ms  hw 69100 cyc  cpu 284.5 ms  golden OK
+truck_0028.png               truck      100.0%  (2nd automobile 0%, 3rd ship 0%)  truth truck     OK  1.558 ms  hw 69100 cyc  cpu 283.6 ms  golden OK
+truck_0034.png               truck      100.0%  (2nd airplane 0%, 3rd automobile 0%)  truth truck     OK  1.505 ms  hw 69100 cyc  cpu 283.4 ms  golden OK
+truck_0038.png               truck      100.0%  (2nd automobile 0%, 3rd dog 0%)  truth truck     OK  1.525 ms  hw 69100 cyc  cpu 284.2 ms  golden OK
+truck_0045.png               truck      100.0%  (2nd automobile 0%, 3rd airplane 0%)  truth truck     OK  1.515 ms  hw 69100 cyc  cpu 283.9 ms  golden OK
+truck_0047.png               truck       98.3%  (2nd automobile 1%, 3rd airplane 0%)  truth truck     OK  1.529 ms  hw 69100 cyc  cpu 283.1 ms  golden OK
+truck_0050.png               truck      100.0%  (2nd ship 0%, 3rd airplane 0%)  truth truck     OK  1.557 ms  hw 69100 cyc  cpu 282.4 ms  golden OK
+truck_0076.png               truck      100.0%  (2nd airplane 0%, 3rd bird 0%)  truth truck     OK  1.583 ms  hw 69100 cyc  cpu 282.6 ms  golden OK
+
+101 images, 101 FPGA runs: transaction median 1.530 ms p95 1.624 ms; golden mismatches 0; accuracy 86/100 = 86.0%
+annotated images + results.csv in /tmp/r8_results

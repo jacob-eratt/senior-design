@@ -1,0 +1,175 @@
+{
+ "system": {
+  "board": "ZynqMP KV260 revB",
+  "kernel": "5.15.0-1075-xilinx-zynqmp",
+  "os": "Ubuntu 22.04.4 LTS",
+  "cpu": "4x Cortex-A53",
+  "cpu_mhz": 1333,
+  "governor": "userspace",
+  "python": "3.10.12",
+  "numpy": "1.21.5",
+  "blas": "/usr/lib/aarch64-linux-gnu/blas/libblas.so.3.10.0",
+  "gcc": "gcc (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0",
+  "c_flags": "-O3 -mcpu=cortex-a53 -fopenmp -shared -fPIC",
+  "fpga_interface": "0x52384e01",
+  "pl_clock_mhz": 100,
+  "array": "27x26 INT8 (702 MACs)",
+  "bitstream_sha256": "2448c24b61055229763e126f2c08d30c9c81161ad642eb6bd0c49e0ce003ebc5",
+  "parameter_image_sha256": "bebff1d2b84768714a6c5a98ce43a133ebbb81693f0e91f53d5f8fa440d40124"
+ },
+ "macs_per_frame": 32562192,
+ "images": 100,
+ "accuracy_top1": [
+  86,
+  100
+ ],
+ "preprocess": {
+  "n": 100,
+  "median_ms": 0.43214250035816804,
+  "p95_ms": 0.45712950027336774,
+  "mean_ms": 0.43669607995980186,
+  "min_ms": 0.42616300015652087,
+  "max_ms": 0.5636000005324604
+ },
+ "cold_start": {
+  "load_export_and_compile_ms": 26.559842999631655,
+  "fpga_parameter_upload_ms": 28.945481999471667,
+  "fpga_parameter_bytes": 287488,
+  "fpga_weight_dma_us": 202.257,
+  "c_model_prepare_ms": 4.645607999918866
+ },
+ "backends": {
+  "fpga": {
+   "network": {
+    "n": 2000,
+    "median_ms": 0.8396450002692291,
+    "p95_ms": 0.9224539999195258,
+    "mean_ms": 0.8523149394977736,
+    "min_ms": 0.8343059998878743,
+    "max_ms": 1.028851999762992
+   },
+   "end_to_end": {
+    "n": 100,
+    "median_ms": 1.3504465000551136,
+    "p95_ms": 1.4883964997807198,
+    "mean_ms": 1.3751727199905872,
+    "min_ms": 1.322716999311524,
+    "max_ms": 1.6434919998573605
+   },
+   "throughput_fps": 1180.7439506245707,
+   "process_cpu_util_pct": 15.653692852754235,
+   "bit_exact": true,
+   "images_checked": 100,
+   "mismatches": 0,
+   "gops": 77.56180764384723
+  },
+  "c-4core": {
+   "network": {
+    "n": 300,
+    "median_ms": 13.090417500279727,
+    "p95_ms": 14.065581050090259,
+    "mean_ms": 13.286481359964455,
+    "min_ms": 12.959763999788265,
+    "max_ms": 15.539560000433994
+   },
+   "end_to_end": {
+    "n": 100,
+    "median_ms": 13.83186500015654,
+    "p95_ms": 14.770908999980747,
+    "mean_ms": 14.10411603996181,
+    "min_ms": 13.700951999453537,
+    "max_ms": 26.00129799975548
+   },
+   "throughput_fps": 75.4183275510722,
+   "process_cpu_util_pct": 378.8461531354776,
+   "bit_exact": true,
+   "images_checked": 100,
+   "mismatches": 0,
+   "gops": 4.974966153570607
+  },
+  "c-1core": {
+   "network": {
+    "n": 300,
+    "median_ms": 37.74473649991705,
+    "p95_ms": 38.633370000115974,
+    "mean_ms": 37.90246858665645,
+    "min_ms": 37.5662589995045,
+    "max_ms": 38.883926999915275
+   },
+   "end_to_end": {
+    "n": 100,
+    "median_ms": 38.462933000573685,
+    "p95_ms": 39.31016204987827,
+    "mean_ms": 38.54038857011801,
+    "min_ms": 38.328376000208664,
+    "max_ms": 39.50803499992617
+   },
+   "throughput_fps": 26.411413302220094,
+   "process_cpu_util_pct": 99.94300995421338,
+   "bit_exact": true,
+   "images_checked": 100,
+   "mismatches": 0,
+   "gops": 1.725389816938929
+  },
+  "numpy-blas": {
+   "network": {
+    "n": 10,
+    "median_ms": 342.5316405000558,
+    "p95_ms": 343.06524715002524,
+    "mean_ms": 342.5668553999458,
+    "min_ms": 342.09716900022613,
+    "max_ms": 343.06802500032063
+   },
+   "end_to_end": {
+    "n": 10,
+    "median_ms": 343.3500955002273,
+    "p95_ms": 343.5525894002694,
+    "mean_ms": 343.3668540000326,
+    "min_ms": 343.15979500024696,
+    "max_ms": 343.60119300072256
+   },
+   "throughput_fps": 2.914076059485379,
+   "process_cpu_util_pct": 99.94769848344468,
+   "bit_exact": true,
+   "images_checked": 10,
+   "mismatches": 0,
+   "gops": 0.19012662276958148
+  },
+  "numpy-ref": {
+   "network": {
+    "n": 10,
+    "median_ms": 282.94178000032844,
+    "p95_ms": 284.9074202000338,
+    "mean_ms": 283.06193210000856,
+    "min_ms": 281.3182939999024,
+    "max_ms": 285.26669300026697
+   },
+   "end_to_end": {
+    "n": 10,
+    "median_ms": 284.87886250013617,
+    "p95_ms": 288.3562978502141,
+    "mean_ms": 285.56548510005086,
+    "min_ms": 284.48023199962336,
+    "max_ms": 288.8422920004814
+   },
+   "throughput_fps": 3.5216894347734526,
+   "process_cpu_util_pct": 99.93334121588121,
+   "bit_exact": true,
+   "images_checked": 10,
+   "mismatches": 0,
+   "gops": 0.23016884957719713
+  }
+ },
+ "fpga_hw": {
+  "pl_cycles": 69100,
+  "pl_run_ms": 0.703638,
+  "frame_dma_us": 39.4945,
+  "ioctl_ms": 0.7469725,
+  "feed_cycles": 56324,
+  "weight_tile_passes": 311,
+  "ppu_cycles": 8965,
+  "pl_only_gops": 94.24657597684515,
+  "mac_utilisation_pct": 67.12719086669883
+ },
+ "timer_boundaries": "(time.perf_counter on the A53):\n  network     quantized INT8 32x32x3 frame in memory -> 10 INT8 logits in memory.\n              For fpga this includes the ioctl, frame packing, MM2S DMA, PL run and result read.\n  end-to-end  decoded RGB image -> class index, adding centre crop + LANCZOS resize + quantize.\n  throughput  back-to-back frames over the whole image set, one process, frames/s."
+}

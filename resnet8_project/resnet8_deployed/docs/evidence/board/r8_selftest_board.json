@@ -1,0 +1,296 @@
+{
+ "host": {
+  "system": "Linux",
+  "node": "kria",
+  "release": "5.15.0-1075-xilinx-zynqmp",
+  "version": "#79-Ubuntu SMP Tue Jun 30 05:26:31 UTC 2026",
+  "machine": "aarch64",
+  "processor": "aarch64"
+ },
+ "id": "0x52384e01",
+ "config": "0x20041a1b",
+ "param_load": {
+  "bytes": 287488,
+  "dma_ns": {
+   "prog": 32281,
+   "weights": 115782,
+   "params": 26601
+  },
+  "wall_s": 0.028822631999901205,
+  "sha256": "bebff1d2b84768714a6c5a98ce43a133ebbb81693f0e91f53d5f8fa440d40124"
+ },
+ "layers_sample": [
+  {
+   "layer": "conv0",
+   "words": 1024,
+   "match": true,
+   "cycles": 10385,
+   "dump_ns": 46130
+  },
+  {
+   "layer": "block1_conv1",
+   "words": 1024,
+   "match": true,
+   "cycles": 20770,
+   "dump_ns": 40690
+  },
+  {
+   "layer": "block1_conv2",
+   "words": 1024,
+   "match": true,
+   "cycles": 31155,
+   "dump_ns": 40660
+  },
+  {
+   "layer": "block1_relu",
+   "words": 1024,
+   "match": true,
+   "cycles": 33237,
+   "dump_ns": 41171
+  },
+  {
+   "layer": "block2_conv1",
+   "words": 512,
+   "match": true,
+   "cycles": 38643,
+   "dump_ns": 26390
+  },
+  {
+   "layer": "block2_conv2",
+   "words": 512,
+   "match": true,
+   "cycles": 48675,
+   "dump_ns": 26131
+  },
+  {
+   "layer": "block2_shortcut",
+   "words": 512,
+   "match": true,
+   "cycles": 49969,
+   "dump_ns": 26050
+  },
+  {
+   "layer": "block2_relu",
+   "words": 512,
+   "match": true,
+   "cycles": 51027,
+   "dump_ns": 25910
+  },
+  {
+   "layer": "block3_conv1",
+   "words": 256,
+   "match": true,
+   "cycles": 56495,
+   "dump_ns": 26351
+  },
+  {
+   "layer": "block3_conv2",
+   "words": 256,
+   "match": true,
+   "cycles": 66643,
+   "dump_ns": 25530
+  },
+  {
+   "layer": "block3_shortcut",
+   "words": 256,
+   "match": true,
+   "cycles": 67951,
+   "dump_ns": 25270
+  },
+  {
+   "layer": "block3_relu",
+   "words": 256,
+   "match": true,
+   "cycles": 68497,
+   "dump_ns": 25610
+  },
+  {
+   "layer": "avgpool",
+   "words": 4,
+   "match": true,
+   "cycles": 68772,
+   "dump_ns": 13740
+  },
+  {
+   "layer": "logits",
+   "words": 1,
+   "match": true,
+   "cycles": 69094,
+   "dump_ns": 13630
+  }
+ ],
+ "frames": {
+  "sample": {
+   "logits": [
+    -25,
+    3,
+    -64,
+    -50,
+    -96,
+    -80,
+    -77,
+    -87,
+    56,
+    -39
+   ],
+   "class": "ship",
+   "runs": 200,
+   "transaction_ms_median": 1.0000610000133747,
+   "transaction_ms_p95": 1.017174999924464,
+   "ioctl_ms_median": 0.7473785,
+   "run_ms_median": 0.703403,
+   "hw_cycles": [
+    69100
+   ],
+   "hw_ms": 0.691
+  },
+  "noise": {
+   "logits": [
+    -113,
+    -85,
+    -49,
+    1,
+    -128,
+    -45,
+    -77,
+    -47,
+    -128,
+    -52
+   ],
+   "class": "cat",
+   "runs": 200,
+   "transaction_ms_median": 0.9986959998968814,
+   "transaction_ms_p95": 1.0798785498764116,
+   "ioctl_ms_median": 0.7473785,
+   "run_ms_median": 0.703358,
+   "hw_cycles": [
+    69100
+   ],
+   "hw_ms": 0.691
+  },
+  "white": {
+   "logits": [
+    11,
+    -9,
+    10,
+    9,
+    -7,
+    -18,
+    3,
+    -19,
+    -1,
+    -22
+   ],
+   "class": "airplane",
+   "runs": 200,
+   "transaction_ms_median": 1.0000460001720057,
+   "transaction_ms_p95": 1.0136129999636978,
+   "ioctl_ms_median": 0.7472235,
+   "run_ms_median": 0.703168,
+   "hw_cycles": [
+    69100
+   ],
+   "hw_ms": 0.691
+  },
+  "black": {
+   "logits": [
+    1,
+    -14,
+    -2,
+    4,
+    8,
+    -6,
+    0,
+    -11,
+    -23,
+    -25
+   ],
+   "class": "deer",
+   "runs": 200,
+   "transaction_ms_median": 0.9969259999706992,
+   "transaction_ms_p95": 1.0112199499189956,
+   "ioctl_ms_median": 0.747338,
+   "run_ms_median": 0.703293,
+   "hw_cycles": [
+    69100
+   ],
+   "hw_ms": 0.691
+  },
+  "checker": {
+   "logits": [
+    -128,
+    86,
+    -128,
+    52,
+    -128,
+    -73,
+    91,
+    -128,
+    -128,
+    -128
+   ],
+   "class": "frog",
+   "runs": 200,
+   "transaction_ms_median": 0.9974309998597164,
+   "transaction_ms_p95": 1.0111240498872576,
+   "ioctl_ms_median": 0.747493,
+   "run_ms_median": 0.7033775,
+   "hw_cycles": [
+    69100
+   ],
+   "hw_ms": 0.691
+  },
+  "gradient": {
+   "logits": [
+    16,
+    -36,
+    11,
+    6,
+    -24,
+    -11,
+    -13,
+    -13,
+    -32,
+    -43
+   ],
+   "class": "airplane",
+   "runs": 200,
+   "transaction_ms_median": 0.9997110000767861,
+   "transaction_ms_p95": 1.0176599999340397,
+   "ioctl_ms_median": 0.747803,
+   "run_ms_median": 0.7032430000000001,
+   "hw_cycles": [
+    69100
+   ],
+   "hw_ms": 0.691
+  },
+  "edge": {
+   "logits": [
+    6,
+    -6,
+    -7,
+    3,
+    -13,
+    -22,
+    -1,
+    -51,
+    -41,
+    -39
+   ],
+   "class": "airplane",
+   "runs": 200,
+   "transaction_ms_median": 0.997890999997253,
+   "transaction_ms_p95": 1.0124190002215983,
+   "ioctl_ms_median": 0.7476430000000001,
+   "run_ms_median": 0.703368,
+   "hw_cycles": [
+    69100
+   ],
+   "hw_ms": 0.691
+  }
+ },
+ "recovery": {
+  "forced_fault_errno": 5
+ },
+ "runs_counter": 1482
+}

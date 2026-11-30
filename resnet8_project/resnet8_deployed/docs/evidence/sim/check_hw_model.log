@@ -1,0 +1,24 @@
+program: 15 instructions, 8397 weight rows (311 tiles), 572 parameter entries, buffers {'input': 0, 'conv0': 1, 'block1_conv1': 0, 'block1_conv2': 2, 'block1_relu': 0, 'block2_conv1': 1, 'block2_conv2': 2, 'block2_shortcut': 1, 'block2_relu': 0, 'block3_conv1': 1, 'block3_conv2': 2, 'block3_shortcut': 1, 'block3_relu': 0, 'avgpool': 1, 'logits': 0}
+  conv0            op=1 src=0 src2=0 dst=1 32x32->32x32 gin=1 gout=1 wbase=0 pbase=0
+  block1_conv1     op=1 src=1 src2=0 dst=0 32x32->32x32 gin=1 gout=1 wbase=243 pbase=26
+  block1_conv2     op=1 src=0 src2=0 dst=2 32x32->32x32 gin=1 gout=1 wbase=486 pbase=52
+  block1_add       op=2 src=2 src2=1 dst=0 32x32->32x32 gin=1 gout=1 wbase=0 pbase=0
+  block2_conv1     op=1 src=0 src2=0 dst=1 32x32->16x16 gin=1 gout=2 wbase=729 pbase=78
+  block2_conv2     op=1 src=1 src2=0 dst=2 16x16->16x16 gin=2 gout=2 wbase=1215 pbase=130
+  block2_shortcut  op=1 src=0 src2=0 dst=1 32x32->16x16 gin=1 gout=2 wbase=2187 pbase=182
+  block2_add       op=2 src=2 src2=1 dst=0 16x16->16x16 gin=2 gout=2 wbase=0 pbase=0
+  block3_conv1     op=1 src=0 src2=0 dst=1 16x16->8x8 gin=2 gout=4 wbase=2241 pbase=234
+  block3_conv2     op=1 src=1 src2=0 dst=2 8x8->8x8 gin=4 gout=4 wbase=4185 pbase=338
+  block3_shortcut  op=1 src=0 src2=0 dst=1 16x16->8x8 gin=2 gout=4 wbase=8073 pbase=442
+  block3_add       op=2 src=2 src2=1 dst=0 8x8->8x8 gin=4 gout=4 wbase=0 pbase=0
+  avgpool          op=3 src=0 src2=0 dst=1 8x8->1x1 gin=4 gout=4 wbase=0 pbase=0
+  logits           op=1 src=1 src2=0 dst=0 1x1->1x1 gin=4 gout=1 wbase=8289 pbase=546
+  end              op=0 src=0 src2=0 dst=0 0x0->0x0 gin=0 gout=0 wbase=0 pbase=0
+PASS sample    logits=[-25, 3, -64, -50, -96, -80, -77, -87, 56, -39] intermediates=186498 bytes {'passes': 311, 'vectors': 56324, 'ppu_ops': 8965}
+PASS noise     logits=[-113, -85, -49, 1, -128, -45, -77, -47, -128, -52] intermediates=186498 bytes {'passes': 311, 'vectors': 56324, 'ppu_ops': 8965}
+PASS white     logits=[11, -9, 10, 9, -7, -18, 3, -19, -1, -22] intermediates=186498 bytes {'passes': 311, 'vectors': 56324, 'ppu_ops': 8965}
+PASS black     logits=[1, -14, -2, 4, 8, -6, 0, -11, -23, -25] intermediates=186498 bytes {'passes': 311, 'vectors': 56324, 'ppu_ops': 8965}
+PASS checker   logits=[-128, 86, -128, 52, -128, -73, 91, -128, -128, -128] intermediates=186498 bytes {'passes': 311, 'vectors': 56324, 'ppu_ops': 8965}
+PASS gradient  logits=[16, -36, 11, 6, -24, -11, -13, -13, -32, -43] intermediates=186498 bytes {'passes': 311, 'vectors': 56324, 'ppu_ops': 8965}
+PASS edge      logits=[6, -6, -7, 3, -13, -22, -1, -51, -41, -39] intermediates=186498 bytes {'passes': 311, 'vectors': 56324, 'ppu_ops': 8965}
+PASS check_hw_model: tiled model bit-exact on all frames and layers

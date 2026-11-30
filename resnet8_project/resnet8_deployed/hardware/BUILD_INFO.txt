@@ -1,0 +1,18 @@
+build_dir: build/vivado_20261130_024743
+log: build/logs/vivado_20261130_024743.log
+vivado: Vivado v2024.2 (64-bit) SW Build 5239630 (Windows host, batch mode); bit.bin via bootgen -arch zynqmp -process_bitstream bin
+date: 2026-11-30T03:40:52-06:00
+rtl sha256:
+42b637c367f0aa0b21a12472b9744251f1d8e69b062e7c833ad014b1438a84cf  rtl/r8_axi_top.sv
+53b05285e1a47809596b54ff7df4b4a765147d6352561b7cb6badeb4b336c381  rtl/r8_core.sv
+e29215114f2f086da0ebb1288705f6e06062019247527e8cba392dec85500f53  rtl/r8_pkg.sv
+1832e8f1396fc14423f78fa73317973e1c3fa83bf8c0c18fb0e5136ec38a56e8  rtl/r8_ppu.sv
+90e8ef20aaaf0babdbe13003a8ba2a140f44dd282d6e2d96585aa5906ee01b51  rtl/r8_sdp_ram.sv
+60c2391006e330910e7ace32932876f5940a7fa8a3c8eebcfbff841185f5f3a4  rtl/r8_axi_bd.v
+38e0b4a1a3b257aa23a63e60fa34fb6cf4ef185905e0f9a5be3fc1293c006717  ../brainstorming/conv0/arch3_ws_tpu_27x26/rtl/ws_pkg.sv
+f2465e22f29371eaf534f0418466edb3a9d0add2f9732821f128614d33dd7adc  ../brainstorming/conv0/arch3_ws_tpu_27x26/rtl/ws_pe.sv
+5be50b71151a665cf31ebffd86563158a1dc5b41a96b1d0405ca1508548f780e  ../brainstorming/conv0/arch3_ws_tpu_27x26/rtl/ws_column.sv
+7680a1f3cfe0314d3a73729fe4fb8dac2135eb8bbc38e4b9e34d2de7b4df2f0d  ../brainstorming/conv0/arch3_ws_tpu_27x26/rtl/ws_array.sv
+2a5c8a8e83d4bc0edf0b50507058dd0c9d27645edb8a176b2f5e0d4a95f728b0  ../brainstorming/conv0/arch3_ws_tpu_27x26/rtl/ws_skew.sv
+0ef49f02bf798cf3b1e37d045ddf8e72153ed4663f1d8b605be11c56cbf8885f  ../brainstorming/conv0/arch3_ws_tpu_27x26/rtl/ws_mxu.sv
+384b5380a9e2bd75ff88c56072dbbbd923f19c6db854fde6be7fafc7d752f6cc  scripts/build_r8_soc.tcl

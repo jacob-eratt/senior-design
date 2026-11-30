@@ -1,0 +1,11 @@
+interface 0x52384e01, parameters 287488 B loaded in 28.82 ms (weights DMA 115.8 us = 2320.8 MB/s), image sha256 bebff1d2b84768714a6c5a98ce43a133ebbb81693f0e91f53d5f8fa440d40124
+PASS per-layer dump: 14 tensors bit-exact for 'sample'
+PASS sample    200 runs bit-exact, class ship       transaction median 1.000 ms p95 1.017 ms, ioctl 0.747 ms, run 0.703 ms, cycles [69100]
+PASS noise     200 runs bit-exact, class cat        transaction median 0.999 ms p95 1.080 ms, ioctl 0.747 ms, run 0.703 ms, cycles [69100]
+PASS white     200 runs bit-exact, class airplane   transaction median 1.000 ms p95 1.014 ms, ioctl 0.747 ms, run 0.703 ms, cycles [69100]
+PASS black     200 runs bit-exact, class deer       transaction median 0.997 ms p95 1.011 ms, ioctl 0.747 ms, run 0.703 ms, cycles [69100]
+PASS checker   200 runs bit-exact, class frog       transaction median 0.997 ms p95 1.011 ms, ioctl 0.747 ms, run 0.703 ms, cycles [69100]
+PASS gradient  200 runs bit-exact, class airplane   transaction median 1.000 ms p95 1.018 ms, ioctl 0.748 ms, run 0.703 ms, cycles [69100]
+PASS edge      200 runs bit-exact, class airplane   transaction median 0.998 ms p95 1.012 ms, ioctl 0.748 ms, run 0.703 ms, cycles [69100]
+PASS recovery: forced watchdog fault (errno 5), soft reset, warm rerun bit-exact
+PASS r8_selftest: report /tmp/r8_selftest_board.json

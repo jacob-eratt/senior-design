@@ -1,0 +1,6 @@
+# Keep LF everywhere: shell scripts run on the KV260 and BUILD_INFO.txt records LF source hashes.
+* text=auto eol=lf
+*.bin binary
+*.bit binary
+*.xsa binary
+*.png binary
